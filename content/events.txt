@@ -10,14 +10,13 @@ title: Women's Fellowship
 description: Worship Service at 6:30 AM. Intercessory prayer from 8 AM - 10 PM, 11 AM - 12 PM, 2 PM - 3 PM, 6 PM - 7 PM
 
 
-title: Lifeline Picnic
-description: Church Picnic 
-flyer: 2026 Lifeline Picnic.jpg
+title: Lifeline Upcoming Events
+description: Lifeline Upcoming Events
+flyer: Upcoming Events 2026-27.jpg
 
-
-title: Thanksgiving Service
-description: Thanksgiving Service
-flyer: 2026 Thanksgiving Service.jpg
+title: TAMA Christmas Service
+description: TANA Christmas Service
+flyer: Christmas-26.jpg
 
 title: Life Groups
 description: Alternate Fridays at 8 PM. Contact us for more information
