@@ -15,4 +15,5 @@ button_text: GIVE ONLINE
 button_url: https://tithe.ly/give_new/www/#/tithely/give-one-time/1293597
 
 title: Giving
+description: Lifeline Upcoming Events
 flyer: Ways to Give Infographic.png
