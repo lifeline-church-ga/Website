@@ -14,7 +14,7 @@ title: Lifeline Upcoming Events
 description: Lifeline Upcoming Events
 flyer: Upcoming Events 2026-27.jpg
 
-title: TAMA Christmas Service
+title: Christmas Service
 description: Christmas Service
 flyer: Christmas-26.jpg
 
